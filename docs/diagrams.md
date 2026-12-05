@@ -26,7 +26,7 @@ sequenceDiagram
 ## 2. Use-case diagram — visitor goals
 
 ```mermaid
-flowchart LR
+flowchart TB
     V([Visitor / recruiter / teacher])
     V --> UC1((Read introduction))
     V --> UC2((Switch language kk / ru / en / zh))
@@ -68,7 +68,7 @@ flowchart TB
 ## 4. Sitemap
 
 ```mermaid
-flowchart LR
+flowchart TD
     Home["index.html (one page)"] --> A[#about — Introduction]
     Home --> E[#education — KBTU, School-gymnasium 152]
     Home --> C[#courses — Completed courses]
