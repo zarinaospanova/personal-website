@@ -4,7 +4,7 @@
   /* ===== Settings: change these two values before publishing ===== */
   var CONFIG = {
     email: 'YOUR_PUBLIC_EMAIL@example.com',          // public email shown via the contact form
-    github: 'https://github.com/YOUR_GITHUB_USERNAME' // your GitHub profile
+    github: 'https://github.com/zarinaospanova' // your GitHub profile
   };
 
   var SUPPORTED = ['kk', 'ru', 'en', 'zh'];
