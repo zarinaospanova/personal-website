@@ -24,6 +24,7 @@
         <ul>
           <li><a href="#about" data-i18n="nav.about">About</a></li>
           <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
           <li><a href="#courses" data-i18n="nav.courses">Courses</a></li>
           <li><a href="#interests" data-i18n="nav.interests">Interests</a></li>
           <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
@@ -47,7 +48,10 @@
     </noscript>
 
     <section id="about" class="hero container reveal" aria-labelledby="hero-title">
-      <div class="avatar" aria-hidden="true">ZO</div>
+      <picture>
+        <source srcset="assets/zarina.webp" type="image/webp">
+        <img class="photo" src="assets/zarina.jpg" width="240" height="240" alt="Portrait of Zarina Ospanova" data-i18n-alt="photoAlt">
+      </picture>
       <p class="eyebrow" data-i18n="hero.role">Information Systems student · KBTU</p>
       <h1 id="hero-title" data-i18n="hero.greeting">Hi, I'm Zarina Ospanova</h1>
       <p class="lead" data-i18n="hero.intro"></p>
@@ -71,6 +75,11 @@
           <h3 data-i18n="education.schoolName">School-gymnasium No. 152, Almaty</h3>
         </li>
       </ol>
+    </section>
+
+    <section id="experience" class="section container reveal" aria-labelledby="experience-title">
+      <h2 id="experience-title" data-i18n="experience.title">Work experience</h2>
+      <ol class="timeline" id="experience-list"></ol>
     </section>
 
     <section id="courses" class="section container reveal" aria-labelledby="courses-title">

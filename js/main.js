@@ -70,6 +70,27 @@
     return li;
   }
 
+  function jobLi(job) {
+    var li = document.createElement('li');
+    var meta = document.createElement('p');
+    meta.className = 'meta';
+    meta.textContent = job.period;
+    var h = document.createElement('h3');
+    h.textContent = job.role;
+    var org = document.createElement('p');
+    org.textContent = job.company;
+    li.appendChild(meta);
+    li.appendChild(h);
+    li.appendChild(org);
+    if (job.desc) {
+      var d = document.createElement('p');
+      d.className = 'muted';
+      d.textContent = job.desc;
+      li.appendChild(d);
+    }
+    return li;
+  }
+
   function applyLang(lang) {
     currentLang = SUPPORTED.indexOf(lang) !== -1 ? lang : DEFAULT_LANG;
     var root = document.documentElement;
@@ -82,10 +103,14 @@
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       el.textContent = t(el.getAttribute('data-i18n'));
     });
+    document.querySelectorAll('[data-i18n-alt]').forEach(function (el) {
+      el.setAttribute('alt', t(el.getAttribute('data-i18n-alt')));
+    });
     document.querySelectorAll('[data-i18n-aria]').forEach(function (el) {
       el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria')));
     });
 
+    renderList('experience-list', t('experience.items'), jobLi);
     renderList('course-list', t('courses.items'), courseLi);
     renderList('hobby-list', t('interests.hobbies'), textLi);
     renderList('achievement-list', t('interests.achievements'), textLi);

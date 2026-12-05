@@ -9,7 +9,7 @@ window.I18N = {
     name: 'Zarina Ospanova',
     skip: 'Skip to main content',
     langLabel: 'Choose language',
-    nav: { label: 'Main navigation', menu: 'Menu', about: 'About', education: 'Education', courses: 'Courses', interests: 'Interests', projects: 'Projects', plans: 'Plans', contact: 'Contact' },
+    nav: { label: 'Main navigation', menu: 'Menu', about: 'About', education: 'Education', experience: 'Experience', courses: 'Courses', interests: 'Interests', projects: 'Projects', plans: 'Plans', contact: 'Contact' },
     hero: {
       role: 'Information Systems student · KBTU',
       greeting: 'Hi, I’m Zarina Ospanova',
@@ -25,6 +25,14 @@ window.I18N = {
       uniMajor: 'Major: Information Systems · 3rd year',
       schoolPeriod: 'Graduated in 2024',
       schoolName: 'School-gymnasium No. 152, Almaty'
+    },
+    photoAlt: 'Portrait of Zarina Ospanova',
+    experience: {
+      title: 'Work experience',
+      items: [
+        { period: 'June 2026 – present', role: 'Business Analyst', company: 'YILIANDA International', desc: '' },
+        { period: 'August 2024 – May 2026', role: 'Curator-mentor (UNT preparation)', company: 'Akzhol Education', desc: 'Mentored 11th-grade students preparing for the Unified National Testing (UNT) in mathematics and informatics.' }
+      ]
     },
     courses: {
       title: 'Completed courses',
@@ -93,7 +101,7 @@ window.I18N = {
     name: 'Зарина Оспанова',
     skip: 'Перейти к содержимому',
     langLabel: 'Выбор языка',
-    nav: { label: 'Основная навигация', menu: 'Меню', about: 'Обо мне', education: 'Образование', courses: 'Дисциплины', interests: 'Интересы', projects: 'Проекты', plans: 'Планы', contact: 'Контакты' },
+    nav: { label: 'Основная навигация', menu: 'Меню', about: 'Обо мне', education: 'Образование', experience: 'Опыт', courses: 'Дисциплины', interests: 'Интересы', projects: 'Проекты', plans: 'Планы', contact: 'Контакты' },
     hero: {
       role: 'Студентка направления «Информационные системы» · KBTU',
       greeting: 'Привет, я Зарина Оспанова',
@@ -109,6 +117,14 @@ window.I18N = {
       uniMajor: 'Направление: Информационные системы · 3 курс',
       schoolPeriod: 'Окончила в 2024 году',
       schoolName: 'Школа-гимназия № 152, Алматы'
+    },
+    photoAlt: 'Портрет Зарины Оспановой',
+    experience: {
+      title: 'Опыт работы',
+      items: [
+        { period: 'Июнь 2026 – по настоящее время', role: 'Бизнес-аналитик', company: 'YILIANDA International', desc: '' },
+        { period: 'Август 2024 – май 2026', role: 'Куратор-ментор (подготовка к ЕНТ)', company: 'Akzhol Education', desc: 'Готовила учеников 11 класса к ЕНТ по математике и информатике.' }
+      ]
     },
     courses: {
       title: 'Пройденные дисциплины',
@@ -177,7 +193,7 @@ window.I18N = {
     name: 'Зарина Оспанова',
     skip: 'Негізгі мазмұнға өту',
     langLabel: 'Тілді таңдау',
-    nav: { label: 'Негізгі навигация', menu: 'Мәзір', about: 'Мен туралы', education: 'Білім', courses: 'Пәндер', interests: 'Қызығушылықтар', projects: 'Жобалар', plans: 'Жоспарлар', contact: 'Байланыс' },
+    nav: { label: 'Негізгі навигация', menu: 'Мәзір', about: 'Мен туралы', education: 'Білім', experience: 'Тәжірибе', courses: 'Пәндер', interests: 'Қызығушылықтар', projects: 'Жобалар', plans: 'Жоспарлар', contact: 'Байланыс' },
     hero: {
       role: '«Ақпараттық жүйелер» студенті · KBTU',
       greeting: 'Сәлем, мен — Зарина Оспанова',
@@ -193,6 +209,14 @@ window.I18N = {
       uniMajor: 'Мамандығы: Ақпараттық жүйелер · 3-курс',
       schoolPeriod: '2024 жылы бітірдім',
       schoolName: '№152 мектеп-гимназия, Алматы'
+    },
+    photoAlt: 'Зарина Оспанованың портреті',
+    experience: {
+      title: 'Жұмыс тәжірибесі',
+      items: [
+        { period: 'Маусым 2026 – қазіргі уақытқа дейін', role: 'Бизнес-талдаушы', company: 'YILIANDA International', desc: '' },
+        { period: 'Тамыз 2024 – мамыр 2026', role: 'Куратор-ментор (ҰБТ-ға дайындық)', company: 'Akzhol Education', desc: '11-сынып оқушыларын математика және информатика пәндерінен ҰБТ-ға дайындадым.' }
+      ]
     },
     courses: {
       title: 'Оқыған пәндерім',
@@ -261,7 +285,7 @@ window.I18N = {
     name: '扎丽娜·奥斯帕诺娃',
     skip: '跳到主要内容',
     langLabel: '选择语言',
-    nav: { label: '主导航', menu: '菜单', about: '关于我', education: '教育经历', courses: '课程', interests: '兴趣', projects: '项目', plans: '计划', contact: '联系' },
+    nav: { label: '主导航', menu: '菜单', about: '关于我', education: '教育经历', experience: '经历', courses: '课程', interests: '兴趣', projects: '项目', plans: '计划', contact: '联系' },
     hero: {
       role: '信息系统专业学生 · KBTU',
       greeting: '你好，我是扎丽娜·奥斯帕诺娃',
@@ -277,6 +301,14 @@ window.I18N = {
       uniMajor: '专业：信息系统 · 三年级',
       schoolPeriod: '2024 年毕业',
       schoolName: '阿拉木图第 152 号文理中学'
+    },
+    photoAlt: '扎丽娜·奥斯帕诺娃的照片',
+    experience: {
+      title: '工作经历',
+      items: [
+        { period: '2026 年 6 月至今', role: '业务分析师', company: 'YILIANDA International', desc: '' },
+        { period: '2024 年 8 月 – 2026 年 5 月', role: '学业导师（UNT 备考）', company: 'Akzhol Education', desc: '辅导十一年级学生备考哈萨克斯坦国家统一考试（UNT）的数学和信息学。' }
+      ]
     },
     courses: {
       title: '已修课程',
