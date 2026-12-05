@@ -1,0 +1,22 @@
+# UTF-8 so Kazakh and Cyrillic letters always display correctly
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .html .css .js
+
+# Friendly 404 page and no folder listings
+ErrorDocument 404 /404.html
+Options -Indexes
+
+# Force HTTPS. Turn this on ONLY after the free SSL certificate is active in the
+# InfinityFree control panel, otherwise the site will stop loading.
+# RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-Frame-Options "SAMEORIGIN"
+  # Only this site's own files may run; the hash allows the one tiny inline script in index.html.
+  # If you edit that inline script, the hash must be recalculated.
+  Header set Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; frame-ancestors 'self'"
+</IfModule>
