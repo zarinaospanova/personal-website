@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zarina Ospanova — Information Systems student at KBTU</title>
+  <meta name="description" content="Personal website of Zarina Ospanova, a third-year Information Systems student at KBTU, Almaty.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><span aria-hidden="true">ZO</span><span class="sr-only" data-i18n="name">Zarina Ospanova</span></a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="nav.menu">Menu</button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-i18n-aria="nav.label">
+        <ul>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#courses" data-i18n="nav.courses">Courses</a></li>
+          <li><a href="#interests" data-i18n="nav.interests">Interests</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-aria="langLabel">
+        <button type="button" data-lang="kk" lang="kk" aria-label="Қазақ тілі" title="Қазақ тілі" aria-pressed="false">ҚАЗ</button>
+        <button type="button" data-lang="ru" lang="ru" aria-label="Русский язык" title="Русский язык" aria-pressed="false">РУС</button>
+        <button type="button" data-lang="en" lang="en" aria-label="English" title="English" aria-pressed="true">ENG</button>
+        <button type="button" data-lang="zh" lang="zh" aria-label="中文 (Chinese)" title="中文 (Chinese)" aria-pressed="false">中文</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript>
+      <p class="container noscript">Please enable JavaScript to see the full content. · Толық мазмұнды көру үшін JavaScript қосыңыз. · Включите JavaScript, чтобы увидеть всё содержимое. · 请启用 JavaScript 以查看全部内容。</p>
+    </noscript>
+
+    <section id="about" class="hero container reveal" aria-labelledby="hero-title">
+      <div class="avatar" aria-hidden="true">ZO</div>
+      <p class="eyebrow" data-i18n="hero.role">Information Systems student · KBTU</p>
+      <h1 id="hero-title" data-i18n="hero.greeting">Hi, I'm Zarina Ospanova</h1>
+      <p class="lead" data-i18n="hero.intro"></p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#projects" data-i18n="hero.ctaProjects">View projects</a>
+        <a class="btn" href="#contact" data-i18n="hero.ctaContact">Contact me</a>
+      </div>
+    </section>
+
+    <section id="education" class="section container reveal" aria-labelledby="education-title">
+      <h2 id="education-title" data-i18n="education.title">Education</h2>
+      <ol class="timeline">
+        <li>
+          <p class="meta" data-i18n="education.uniPeriod">2024 – present</p>
+          <h3 data-i18n="education.uniName">Kazakh-British Technical University (KBTU)</h3>
+          <p data-i18n="education.uniSchool">School of Information Technology and Engineering</p>
+          <p data-i18n="education.uniMajor">Major: Information Systems · 3rd year</p>
+        </li>
+        <li>
+          <p class="meta" data-i18n="education.schoolPeriod">Graduated in 2024</p>
+          <h3 data-i18n="education.schoolName">School-gymnasium No. 152, Almaty</h3>
+        </li>
+      </ol>
+    </section>
+
+    <section id="courses" class="section container reveal" aria-labelledby="courses-title">
+      <h2 id="courses-title" data-i18n="courses.title">Completed courses</h2>
+      <p class="muted" data-i18n="courses.subtitle"></p>
+      <ul class="cards" id="course-list"></ul>
+    </section>
+
+    <section id="interests" class="section container reveal" aria-labelledby="interests-title">
+      <h2 id="interests-title" data-i18n="interests.title">Interests &amp; achievements</h2>
+      <div class="grid-3">
+        <div>
+          <h3 data-i18n="interests.hobbiesTitle">Hobbies</h3>
+          <ul class="tags" id="hobby-list"></ul>
+        </div>
+        <div>
+          <h3 data-i18n="interests.achievementsTitle">Achievements</h3>
+          <ul class="plain" id="achievement-list"></ul>
+        </div>
+        <div>
+          <h3 data-i18n="interests.activitiesTitle">Extracurricular</h3>
+          <ul class="tags" id="activity-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container reveal" aria-labelledby="projects-title">
+      <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
+      <p data-i18n="projects.text"></p>
+      <ul class="cards cards-2">
+        <li class="card">
+          <h3 data-i18n="projects.githubTitle">University projects</h3>
+          <p data-i18n="projects.githubDesc"></p>
+          <a class="link-arrow" id="github-link" href="https://github.com/" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">Open GitHub</a>
+        </li>
+        <li class="card">
+          <h3 data-i18n="projects.siteTitle">This website</h3>
+          <p data-i18n="projects.siteDesc"></p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="plans" class="section container reveal" aria-labelledby="plans-title">
+      <h2 id="plans-title" data-i18n="plans.title">Future plans</h2>
+      <p data-i18n="plans.text"></p>
+    </section>
+
+    <section id="contact" class="section container reveal" aria-labelledby="contact-title">
+      <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
+      <p data-i18n="contact.text"></p>
+
+      <form id="contact-form" class="form" novalidate>
+        <div class="field">
+          <label for="f-name" data-i18n="contact.name">Name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" maxlength="80" aria-describedby="f-name-error">
+          <p class="error" id="f-name-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="f-email" data-i18n="contact.email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" maxlength="120" aria-describedby="f-email-error">
+          <p class="error" id="f-email-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="f-message" data-i18n="contact.message">Message</label>
+          <textarea id="f-message" name="message" rows="5" maxlength="2000" aria-describedby="f-message-error"></textarea>
+          <p class="error" id="f-message-error" aria-live="polite"></p>
+        </div>
+        <button class="btn btn-primary" type="submit" data-i18n="contact.send">Send</button>
+        <p class="muted small" data-i18n="contact.note"></p>
+        <p class="status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <h3 id="privacy" data-i18n="privacy.title">Privacy</h3>
+      <p class="muted" data-i18n="privacy.text"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> <span data-i18n="name">Zarina Ospanova</span> · <span data-i18n="footer"></span></p>
+    </div>
+  </footer>
+</body>
+</html>
