@@ -3,7 +3,7 @@
 
   /* ===== Settings: change these two values before publishing ===== */
   var CONFIG = {
-    email: 'YOUR_PUBLIC_EMAIL@example.com',          // public email shown via the contact form
+    email: 'za_ospanova@kbtu.kz',          // public email shown via the contact form
     github: 'https://github.com/zarinaospanova' // your GitHub profile
   };
 
