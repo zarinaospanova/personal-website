@@ -47,3 +47,7 @@ Built with Claude (Anthropic, Claude Opus 5.5) as the AI coding assistant. Promp
 
 ## License
 Code: MIT (see `LICENSE`). Personal text content © 2026 Zarina Ospanova, all rights reserved. No third-party libraries, fonts or images are used.
+
+## Author
+Zarina Ospanova — 3rd-year Information Systems student, KBTU (School of Information Technology and Engineering).
+GitHub: zarinaospanova
